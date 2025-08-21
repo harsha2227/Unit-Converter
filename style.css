@@ -1,0 +1,90 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  height: auto;
+  width: 30rem;
+  margin-top: 70px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 30px;
+  border: 2px solid;
+  border-color: rgb(15, 222, 222);
+  border-radius: 30px;
+  background-color: rgb(15, 222, 222);
+  padding: 30px;
+  box-shadow: #0f0e0e;
+}
+
+.container h1 {
+  color: rgb(87, 66, 66);
+  text-align: center;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.sub-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.sub-container2 {
+  display: flex;
+  gap: 20px;
+}
+
+.form-select,
+#value,
+#convert {
+  height: 3rem;
+  width: 15rem;
+  border-radius: 10px;
+  padding: 0 10px;
+  font-size: 1rem;
+}
+
+#convert {
+  width: 6rem;
+}
+
+.convert-button {
+  padding: 10px 20px;
+  background-color: white;
+  color: rgb(15, 222, 222);
+  border: 2px solid white;
+  border-radius: 10px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.convert-button:hover {
+  background-color: #fff;
+  color: #333;
+}
+
+.result-box {
+  margin-top: 10px;
+  padding: 15px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #333;
+  background-color: #fff;
+  border-radius: 10px;
+  text-align: center;
+  width: 15rem;
+}
